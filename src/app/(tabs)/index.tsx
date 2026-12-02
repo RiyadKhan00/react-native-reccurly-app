@@ -12,7 +12,7 @@ export default function Index() {
       <Link
         href={{
           pathname: '/(tabs)/subscriptions/[id]',
-          params: { id: 'clouade ' },
+          params: { id: 'clouade  },
         }}
       >
         Cloud max subscription
